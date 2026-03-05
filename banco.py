@@ -17,9 +17,9 @@ while True:
 
             match opcao_escolhida:
                 case "1": depositar(conta_usuario)
-                case "2": print("Criar função de saque")
+                case "2": sacar(conta_usuario)
                 case "3": verificar_saldo(conta_usuario)
-                case "4": print("Criar função de mostrar extrato")
+                case "4": mostrar_extrato(conta_usuario)
                 case "5": 
                     print("Encerrando o sistema...")
                     break
